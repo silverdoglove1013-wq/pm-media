@@ -1,5 +1,5 @@
 {
- "updated_jst": "2026-12-18 10:14",
+ "updated_jst": "2026-12-19 08:13",
  "files": {
   "PositionManager_HowTo05_vi_720x1280.mp4": "7121004:1793996087",
   "PositionManager_HowTo03_ru_720x1280.mp4": "9072339:1793993051",
@@ -16,8 +16,6 @@
   "ky_1080x1920.mp4": "9579518:1793328967",
   "ckb_1080x1920.mp4": "9357246:1793329191",
   "st_1080x1920.mp4": "9603884:1793329190",
-  "ha_1080x1920.mp4": "9561644:1793325821",
-  "PositionManager_HowTo02_ar_9x16.mp4": "9832659:1794060767",
   "PositionManager_HowTo01_mr_9x16.mp4": "11504749:1793996092",
   "xh_1080x1920.mp4": "9552908:1793329203",
   "sn_1080x1920.mp4": "9565354:1793329415",
@@ -45,11 +43,9 @@
   "PositionManager_HowTo03_ar_720x1280.mp4": "7786983:1794061202",
   "PositionManager_HowTo05_tr_720x1280.mp4": "7168876:1794057121",
   "PositionManager_HowTo06_vi_720x1280.mp4": "8423081:1794055185",
-  "zu_1080x1920.mp4": "9600212:1793326066",
   "PositionManager_HowTo03_ar_9x16.mp4": "12202284:1794061202",
   "PositionManager_HowTo03_id_720x1280.mp4": "8437421:1793996084",
   "PositionManager_HowTo01_fr_720x1280.mp4": "7742121:1793982376",
-  "PM_tip_20261206_bulk_close_stop_it_1080x1920.mp4": "1877476:1796549237",
   "PositionManager_HowTo02_gu_720x1280.mp4": "6494186:1793996093",
   "PositionManager_HowTo01_pa_9x16.mp4": "11526790:1794055144",
   "PositionManager_HowTo01_mr_720x1280.mp4": "7473431:1793996092",
@@ -57,19 +53,14 @@
   "ny_1080x1920.mp4": "9589735:1793329659",
   "PositionManager_HowTo06_es_720x1280.mp4": "7854817:1793964750",
   "PositionManager_HowTo02_id_9x16.mp4": "10144569:1793990492",
-  "hr_1080x1920.mp4": "9543952:1793326104",
   "PositionManager_HowTo05_kn_720x1280.mp4": "7578101:1794059133",
   "om_1080x1920.mp4": "9573854:1793329852",
   "wo_1080x1920.mp4": "9534171:1793329881",
   "PositionManager_HowTo02_fr_9x16.mp4": "10235114:1793989936",
   "PositionManager_HowTo06_id_9x16.mp4": "13119902:1793996088",
   "PositionManager_HowTo02_nl_720x1280.mp4": "6702951:1794058329",
-  "PM_tip_20261211_close_by_side_de_1080x1920.mp4": "2281609:1796969136",
   "PositionManager_HowTo03_pa_720x1280.mp4": "8348973:1794055897",
   "ak_1080x1920.mp4": "9566624:1793330067",
-  "sr_1080x1920.mp4": "9549690:1793326137",
-  "PositionManager_HowTo02_vi_9x16.mp4": "10158075:1793996082",
-  "PM_tip_20261211_close_by_side_it_1080x1920.mp4": "2267078:1796969204",
   "ug_720x1280.mp4": "4026854:1793332069",
   "si_720x1280.mp4": "4141270:1793326663",
   "su_720x1280.mp4": "4145045:1793330135",
@@ -83,7 +74,12 @@
   "lt_1080x1920.mp4": "9627825:1793327996",
   "lv_1080x1920.mp4": "9565478:1793327997",
   "et_1080x1920.mp4": "9560632:1793327995",
-  "PositionManager_HowTo01_nl_9x16.mp4": "11615256:1794057965"
+  "PositionManager_HowTo01_nl_9x16.mp4": "11615256:1794057965",
+  "PositionManager_HowTo05_ru_720x1280.mp4": "6705153:1793963560",
+  "PositionManager_HowTo01_vi_720x1280.mp4": "7660148:1793996081",
+  "jv_1080x1920.mp4": "9608170:1793330067",
+  "PositionManager_HowTo06_tr_720x1280.mp4": "8550159:1794057574",
+  "PositionManager_HowTo05_de_720x1280.mp4": "7202484:1793995131"
  },
- "uploaded_since_restart": 40369191
+ "uploaded_since_restart": 80095305
 }
