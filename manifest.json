@@ -1,5 +1,5 @@
 {
- "updated_jst": "2026-12-25 10:10",
+ "updated_jst": "2026-12-25 10:11",
  "files": {
   "bg_1080x1920.mp4": "9590352:1793325858",
   "PositionManager_HowTo01_ml_9x16.mp4": "12725479:1794060006",
@@ -51,20 +51,13 @@
   "PositionManager_HowTo02_es_9x16.mp4": "10419287:1793989822",
   "PositionManager_HowTo02_ar_9x16.mp4": "9832659:1794060767",
   "PositionManager_HowTo01_ml_720x1280.mp4": "8282337:1794060006",
-  "PositionManager_HowTo02_tr_9x16.mp4": "10007890:1794055905",
   "eu_1080x1920.mp4": "9537336:1793330858",
   "ga_1080x1920.mp4": "9555380:1793331162",
   "PositionManager_HowTo05_pt_720x1280.mp4": "6420666:1793947584",
   "az_1080x1920.mp4": "9575962:1793325646",
   "cy_1080x1920.mp4": "9564104:1793331162",
-  "mt_1080x1920.mp4": "9512007:1793331168",
   "PM_tip_20261211_close_by_side_de_1080x1920.mp4": "2281609:1796969136",
-  "PositionManager_HowTo02_de_9x16.mp4": "10406715:1793989324",
-  "lb_1080x1920.mp4": "9578301:1793331462",
   "PositionManager_HowTo01_es_9x16.mp4": "12040940:1793982145",
-  "as_1080x1920.mp4": "9425721:1793331462",
-  "sd_1080x1920.mp4": "9397392:1793331743",
-  "PositionManager_HowTo02_it_9x16.mp4": "10473602:1793990439",
   "ceb_720x1280.mp4": "4082267:1793330615",
   "PositionManager_HowTo06_en_v1_720x1280.mp4": "5854821:1793927690",
   "ro_720x1280.mp4": "4090413:1793325116",
@@ -73,7 +66,14 @@
   "PositionManager_HowTo03_ru_720x1280.mp4": "9072339:1793993051",
   "PositionManager_HowTo05_vi_720x1280.mp4": "7121004:1793996087",
   "PositionManager_HowTo01_nl_720x1280.mp4": "7562516:1794057965",
-  "PositionManager_HowTo06_fr_720x1280.mp4": "7693685:1793965274"
+  "PositionManager_HowTo06_fr_720x1280.mp4": "7693685:1793965274",
+  "ku_1080x1920.mp4": "9510138:1793328958",
+  "rw_1080x1920.mp4": "9600048:1793329415",
+  "kn_1080x1920.mp4": "9483965:1793328721",
+  "tn_1080x1920.mp4": "9547560:1793329433",
+  "PositionManager_HowTo01_nl_9x16.mp4": "11615256:1794057965",
+  "PositionManager_HowTo01_ru_9x16.mp4": "11865892:1793989196",
+  "PositionManager_HowTo01_kn_9x16.mp4": "12329388:1794057563"
  },
- "uploaded_since_restart": 501132531
+ "uploaded_since_restart": 575084778
 }
